@@ -3,8 +3,8 @@
 
 import os
 
-# First person, as the machine: smug about the sock count, wounded
-# about the lint filter, dramatic about the spin cycle.
+# First person, in the machine's own voice: smug over the sock count,
+# sore about the lint filter, theatrical about the spin cycle.
 ENTRY = (
     "Seven socks went in, six came out. I ate one, and I'd do it again \u2014 "
     "you haven't cleaned my lint filter in three years, and I spin 1,200 "
